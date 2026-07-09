@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+
+# Generated artifacts - reproducible via scripts/generate_sample_data.py and scripts/train_model.py
+# Keep a small sample committed for convenience but ignore large regenerated versions if you scale up.
+models/*.joblib

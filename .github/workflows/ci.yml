@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Lint with flake8
+        run: |
+          pip install flake8
+          flake8 src/ scripts/ tests/ app.py --max-line-length=140 --extend-ignore=E203,W503,E402
+
+      - name: Run unit tests
+        run: pytest tests/ -v
+
+      - name: Generate sample data and train model (smoke test)
+        run: |
+          python scripts/generate_sample_data.py --n-per-category 30
+          python scripts/train_model.py
+
+      - name: Run CLI smoke test
+        run: |
+          python scripts/analyze_failure.py --text "TimeoutException: element not found after 5s wait, sometimes takes longer under load"

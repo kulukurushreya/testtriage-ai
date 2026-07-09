@@ -1,0 +1,1234 @@
+id,test_name,log_text,category
+147,tests/test_train_scheduler.py::test_case_147,"FAILED tests/test_train_scheduler.py::test_case_147 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 64, in test_case_147
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+111,tests/test_user_profile.py::test_case_111,"ERROR tests/test_user_profile.py::test_case_111 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 291, in test_case_111
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_user_profile-svc' appears unreachable.",ENVIRONMENT
+42,tests/test_api_auth.py::test_case_42,"FAILED tests/test_api_auth.py::test_case_42 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 268, in test_case_42
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+132,tests/test_user_profile.py::test_case_132,"FAILED tests/test_user_profile.py::test_case_132 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 29, in test_case_132
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+192,tests/test_login.py::test_case_192,"FAILED tests/test_login.py::test_case_192 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 252, in test_case_192
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+136,tests/test_train_scheduler.py::test_case_136,"FAILED tests/test_train_scheduler.py::test_case_136 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 258, in test_case_136
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+228,tests/test_user_profile.py::test_case_228,"FAILED tests/test_user_profile.py::test_case_228 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 196, in test_case_228
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+50,tests/test_train_scheduler.py::test_case_50,"FAILED tests/test_train_scheduler.py::test_case_50 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 58, in test_case_50
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""confirm-modal"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+188,tests/test_signal_dashboard.py::test_case_188,"FAILED tests/test_signal_dashboard.py::test_case_188 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 243, in test_case_188
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+80,tests/test_train_scheduler.py::test_case_80,"ERROR tests/test_train_scheduler.py::test_case_80 - OSError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 147, in test_case_80
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+63,tests/test_train_scheduler.py::test_case_63,"ERROR tests/test_train_scheduler.py::test_case_63 - OSError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 180, in test_case_63
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+49,tests/test_diagnostics_panel.py::test_case_49,"FAILED tests/test_diagnostics_panel.py::test_case_49 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 113, in test_case_49
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+68,tests/test_report_export.py::test_case_68,"ERROR tests/test_report_export.py::test_case_68 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 165, in test_case_68
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_report_export-svc' appears unreachable.",ENVIRONMENT
+121,tests/test_diagnostics_panel.py::test_case_121,"FAILED tests/test_diagnostics_panel.py::test_case_121 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 30, in test_case_121
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+90,tests/test_checkout.py::test_case_90,"ERROR tests/test_checkout.py::test_case_90 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 153, in test_case_90
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_checkout-svc' appears unreachable.",ENVIRONMENT
+170,tests/test_api_auth.py::test_case_170,"FAILED tests/test_api_auth.py::test_case_170 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 63, in test_case_170
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+199,tests/test_api_auth.py::test_case_199,"FAILED tests/test_api_auth.py::test_case_199 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 27, in test_case_199
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+122,tests/test_login.py::test_case_122,"FAILED tests/test_login.py::test_case_122 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 200, in test_case_122
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+103,tests/test_report_export.py::test_case_103,"ERROR tests/test_report_export.py::test_case_103 - OSError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 67, in test_case_103
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+141,tests/test_report_export.py::test_case_141,"FAILED tests/test_report_export.py::test_case_141 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 292, in test_case_141
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+129,tests/test_api_auth.py::test_case_129,"FAILED tests/test_api_auth.py::test_case_129 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 214, in test_case_129
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+175,tests/test_signal_dashboard.py::test_case_175,"FAILED tests/test_signal_dashboard.py::test_case_175 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 58, in test_case_175
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+226,tests/test_user_profile.py::test_case_226,"FAILED tests/test_user_profile.py::test_case_226 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 150, in test_case_226
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+145,tests/test_signal_dashboard.py::test_case_145,"FAILED tests/test_signal_dashboard.py::test_case_145 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 287, in test_case_145
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+74,tests/test_diagnostics_panel.py::test_case_74,"ERROR tests/test_diagnostics_panel.py::test_case_74 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 161, in test_case_74
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_diagnostics_panel-svc' appears unreachable.",ENVIRONMENT
+4,tests/test_diagnostics_panel.py::test_case_4,"FAILED tests/test_diagnostics_panel.py::test_case_4 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 132, in test_case_4
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+178,tests/test_user_profile.py::test_case_178,"FAILED tests/test_user_profile.py::test_case_178 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 56, in test_case_178
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+218,tests/test_train_scheduler.py::test_case_218,"FAILED tests/test_train_scheduler.py::test_case_218 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 167, in test_case_218
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+227,tests/test_api_auth.py::test_case_227,"FAILED tests/test_api_auth.py::test_case_227 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 299, in test_case_227
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+219,tests/test_diagnostics_panel.py::test_case_219,"FAILED tests/test_diagnostics_panel.py::test_case_219 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 70, in test_case_219
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+43,tests/test_user_profile.py::test_case_43,"FAILED tests/test_user_profile.py::test_case_43 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 144, in test_case_43
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+140,tests/test_checkout.py::test_case_140,"FAILED tests/test_checkout.py::test_case_140 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 174, in test_case_140
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+47,tests/test_report_export.py::test_case_47,"FAILED tests/test_report_export.py::test_case_47 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 75, in test_case_47
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""user-table"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+128,tests/test_signal_dashboard.py::test_case_128,"FAILED tests/test_signal_dashboard.py::test_case_128 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 256, in test_case_128
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+214,tests/test_login.py::test_case_214,"FAILED tests/test_login.py::test_case_214 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 93, in test_case_214
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+73,tests/test_user_profile.py::test_case_73,"ERROR tests/test_user_profile.py::test_case_73 - OSError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 148, in test_case_73
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+21,tests/test_signal_dashboard.py::test_case_21,"FAILED tests/test_signal_dashboard.py::test_case_21 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 146, in test_case_21
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""status-badge"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+26,tests/test_login.py::test_case_26,"FAILED tests/test_login.py::test_case_26 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 78, in test_case_26
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""status-badge"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+164,tests/test_login.py::test_case_164,"FAILED tests/test_login.py::test_case_164 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 47, in test_case_164
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+82,tests/test_signal_dashboard.py::test_case_82,"ERROR tests/test_signal_dashboard.py::test_case_82 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 231, in test_case_82
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_signal_dashboard-svc' appears unreachable.",ENVIRONMENT
+217,tests/test_report_export.py::test_case_217,"FAILED tests/test_report_export.py::test_case_217 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 269, in test_case_217
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+159,tests/test_train_scheduler.py::test_case_159,"FAILED tests/test_train_scheduler.py::test_case_159 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 181, in test_case_159
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+176,tests/test_diagnostics_panel.py::test_case_176,"FAILED tests/test_diagnostics_panel.py::test_case_176 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 250, in test_case_176
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+88,tests/test_api_auth.py::test_case_88,"ERROR tests/test_api_auth.py::test_case_88 - OSError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 55, in test_case_88
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+79,tests/test_api_auth.py::test_case_79,"ERROR tests/test_api_auth.py::test_case_79 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 206, in test_case_79
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_api_auth-svc' appears unreachable.",ENVIRONMENT
+232,tests/test_login.py::test_case_232,"FAILED tests/test_login.py::test_case_232 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 222, in test_case_232
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+44,tests/test_train_scheduler.py::test_case_44,"FAILED tests/test_train_scheduler.py::test_case_44 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 68, in test_case_44
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""submit-btn"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+201,tests/test_signal_dashboard.py::test_case_201,"FAILED tests/test_signal_dashboard.py::test_case_201 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 275, in test_case_201
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+198,tests/test_checkout.py::test_case_198,"FAILED tests/test_checkout.py::test_case_198 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 34, in test_case_198
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+72,tests/test_train_scheduler.py::test_case_72,"ERROR tests/test_train_scheduler.py::test_case_72 - OSError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 195, in test_case_72
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+237,tests/test_checkout.py::test_case_237,"FAILED tests/test_checkout.py::test_case_237 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 171, in test_case_237
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+174,tests/test_api_auth.py::test_case_174,"FAILED tests/test_api_auth.py::test_case_174 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 61, in test_case_174
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+87,tests/test_login.py::test_case_87,"ERROR tests/test_login.py::test_case_87 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 118, in test_case_87
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_login-svc' appears unreachable.",ENVIRONMENT
+98,tests/test_train_scheduler.py::test_case_98,"ERROR tests/test_train_scheduler.py::test_case_98 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 235, in test_case_98
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_train_scheduler-svc' appears unreachable.",ENVIRONMENT
+81,tests/test_diagnostics_panel.py::test_case_81,"ERROR tests/test_diagnostics_panel.py::test_case_81 - OSError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 99, in test_case_81
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+223,tests/test_diagnostics_panel.py::test_case_223,"FAILED tests/test_diagnostics_panel.py::test_case_223 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 112, in test_case_223
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+20,tests/test_diagnostics_panel.py::test_case_20,"FAILED tests/test_diagnostics_panel.py::test_case_20 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 254, in test_case_20
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""user-table"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+186,tests/test_login.py::test_case_186,"FAILED tests/test_login.py::test_case_186 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 157, in test_case_186
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+195,tests/test_login.py::test_case_195,"FAILED tests/test_login.py::test_case_195 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 116, in test_case_195
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+37,tests/test_user_profile.py::test_case_37,"FAILED tests/test_user_profile.py::test_case_37 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 284, in test_case_37
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""confirm-modal"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+40,tests/test_checkout.py::test_case_40,"FAILED tests/test_checkout.py::test_case_40 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 50, in test_case_40
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+200,tests/test_train_scheduler.py::test_case_200,"FAILED tests/test_train_scheduler.py::test_case_200 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 78, in test_case_200
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+131,tests/test_api_auth.py::test_case_131,"FAILED tests/test_api_auth.py::test_case_131 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 235, in test_case_131
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+96,tests/test_checkout.py::test_case_96,"ERROR tests/test_checkout.py::test_case_96 - OSError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 173, in test_case_96
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+146,tests/test_user_profile.py::test_case_146,"FAILED tests/test_user_profile.py::test_case_146 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 243, in test_case_146
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+239,tests/test_api_auth.py::test_case_239,"FAILED tests/test_api_auth.py::test_case_239 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 104, in test_case_239
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+105,tests/test_login.py::test_case_105,"ERROR tests/test_login.py::test_case_105 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 145, in test_case_105
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_login-svc' appears unreachable.",ENVIRONMENT
+10,tests/test_checkout.py::test_case_10,"FAILED tests/test_checkout.py::test_case_10 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 170, in test_case_10
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""status-badge"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+177,tests/test_login.py::test_case_177,"FAILED tests/test_login.py::test_case_177 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 138, in test_case_177
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+189,tests/test_user_profile.py::test_case_189,"FAILED tests/test_user_profile.py::test_case_189 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 198, in test_case_189
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+134,tests/test_train_scheduler.py::test_case_134,"FAILED tests/test_train_scheduler.py::test_case_134 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 122, in test_case_134
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+135,tests/test_train_scheduler.py::test_case_135,"FAILED tests/test_train_scheduler.py::test_case_135 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 84, in test_case_135
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+182,tests/test_user_profile.py::test_case_182,"FAILED tests/test_user_profile.py::test_case_182 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 83, in test_case_182
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+51,tests/test_login.py::test_case_51,"FAILED tests/test_login.py::test_case_51 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 296, in test_case_51
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+61,tests/test_checkout.py::test_case_61,"ERROR tests/test_checkout.py::test_case_61 - OSError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 146, in test_case_61
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+7,tests/test_checkout.py::test_case_7,"FAILED tests/test_checkout.py::test_case_7 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 67, in test_case_7
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""confirm-modal"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+229,tests/test_api_auth.py::test_case_229,"FAILED tests/test_api_auth.py::test_case_229 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 253, in test_case_229
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+58,tests/test_login.py::test_case_58,"FAILED tests/test_login.py::test_case_58 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 45, in test_case_58
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""confirm-modal"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+38,tests/test_train_scheduler.py::test_case_38,"FAILED tests/test_train_scheduler.py::test_case_38 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 135, in test_case_38
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+66,tests/test_checkout.py::test_case_66,"ERROR tests/test_checkout.py::test_case_66 - OSError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 57, in test_case_66
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+171,tests/test_diagnostics_panel.py::test_case_171,"FAILED tests/test_diagnostics_panel.py::test_case_171 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 135, in test_case_171
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+78,tests/test_signal_dashboard.py::test_case_78,"ERROR tests/test_signal_dashboard.py::test_case_78 - OSError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 240, in test_case_78
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+28,tests/test_user_profile.py::test_case_28,"FAILED tests/test_user_profile.py::test_case_28 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 21, in test_case_28
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+64,tests/test_diagnostics_panel.py::test_case_64,"ERROR tests/test_diagnostics_panel.py::test_case_64 - OSError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 87, in test_case_64
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+89,tests/test_diagnostics_panel.py::test_case_89,"ERROR tests/test_diagnostics_panel.py::test_case_89 - OSError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 294, in test_case_89
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+13,tests/test_api_auth.py::test_case_13,"FAILED tests/test_api_auth.py::test_case_13 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 252, in test_case_13
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""status-badge"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+114,tests/test_api_auth.py::test_case_114,"ERROR tests/test_api_auth.py::test_case_114 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 286, in test_case_114
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_api_auth-svc' appears unreachable.",ENVIRONMENT
+65,tests/test_report_export.py::test_case_65,"ERROR tests/test_report_export.py::test_case_65 - OSError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 57, in test_case_65
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+46,tests/test_login.py::test_case_46,"FAILED tests/test_login.py::test_case_46 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 70, in test_case_46
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""submit-btn"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+225,tests/test_signal_dashboard.py::test_case_225,"FAILED tests/test_signal_dashboard.py::test_case_225 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 138, in test_case_225
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+151,tests/test_report_export.py::test_case_151,"FAILED tests/test_report_export.py::test_case_151 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 163, in test_case_151
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+190,tests/test_report_export.py::test_case_190,"FAILED tests/test_report_export.py::test_case_190 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 73, in test_case_190
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+112,tests/test_diagnostics_panel.py::test_case_112,"ERROR tests/test_diagnostics_panel.py::test_case_112 - OSError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 300, in test_case_112
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+203,tests/test_user_profile.py::test_case_203,"FAILED tests/test_user_profile.py::test_case_203 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 94, in test_case_203
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+130,tests/test_user_profile.py::test_case_130,"FAILED tests/test_user_profile.py::test_case_130 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 187, in test_case_130
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+148,tests/test_train_scheduler.py::test_case_148,"FAILED tests/test_train_scheduler.py::test_case_148 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 257, in test_case_148
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+108,tests/test_login.py::test_case_108,"ERROR tests/test_login.py::test_case_108 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 74, in test_case_108
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_login-svc' appears unreachable.",ENVIRONMENT
+194,tests/test_login.py::test_case_194,"FAILED tests/test_login.py::test_case_194 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 297, in test_case_194
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+33,tests/test_checkout.py::test_case_33,"FAILED tests/test_checkout.py::test_case_33 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 63, in test_case_33
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+152,tests/test_train_scheduler.py::test_case_152,"FAILED tests/test_train_scheduler.py::test_case_152 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 63, in test_case_152
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+2,tests/test_login.py::test_case_2,"FAILED tests/test_login.py::test_case_2 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 35, in test_case_2
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""submit-btn"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+41,tests/test_login.py::test_case_41,"FAILED tests/test_login.py::test_case_41 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 189, in test_case_41
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+235,tests/test_signal_dashboard.py::test_case_235,"FAILED tests/test_signal_dashboard.py::test_case_235 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 69, in test_case_235
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+30,tests/test_report_export.py::test_case_30,"FAILED tests/test_report_export.py::test_case_30 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 102, in test_case_30
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+124,tests/test_train_scheduler.py::test_case_124,"FAILED tests/test_train_scheduler.py::test_case_124 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 159, in test_case_124
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+144,tests/test_report_export.py::test_case_144,"FAILED tests/test_report_export.py::test_case_144 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 255, in test_case_144
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+45,tests/test_report_export.py::test_case_45,"FAILED tests/test_report_export.py::test_case_45 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 236, in test_case_45
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""confirm-modal"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+1,tests/test_signal_dashboard.py::test_case_1,"FAILED tests/test_signal_dashboard.py::test_case_1 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 72, in test_case_1
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+117,tests/test_checkout.py::test_case_117,"ERROR tests/test_checkout.py::test_case_117 - OSError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 90, in test_case_117
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+212,tests/test_user_profile.py::test_case_212,"FAILED tests/test_user_profile.py::test_case_212 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 38, in test_case_212
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+110,tests/test_train_scheduler.py::test_case_110,"ERROR tests/test_train_scheduler.py::test_case_110 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 82, in test_case_110
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_train_scheduler-svc' appears unreachable.",ENVIRONMENT
+127,tests/test_diagnostics_panel.py::test_case_127,"FAILED tests/test_diagnostics_panel.py::test_case_127 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 33, in test_case_127
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+14,tests/test_report_export.py::test_case_14,"FAILED tests/test_report_export.py::test_case_14 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 201, in test_case_14
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+22,tests/test_diagnostics_panel.py::test_case_22,"FAILED tests/test_diagnostics_panel.py::test_case_22 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 205, in test_case_22
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""user-table"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+102,tests/test_user_profile.py::test_case_102,"ERROR tests/test_user_profile.py::test_case_102 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 106, in test_case_102
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_user_profile-svc' appears unreachable.",ENVIRONMENT
+133,tests/test_train_scheduler.py::test_case_133,"FAILED tests/test_train_scheduler.py::test_case_133 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 55, in test_case_133
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+69,tests/test_api_auth.py::test_case_69,"ERROR tests/test_api_auth.py::test_case_69 - OSError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 290, in test_case_69
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+187,tests/test_user_profile.py::test_case_187,"FAILED tests/test_user_profile.py::test_case_187 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 285, in test_case_187
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+160,tests/test_train_scheduler.py::test_case_160,"FAILED tests/test_train_scheduler.py::test_case_160 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 130, in test_case_160
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+109,tests/test_signal_dashboard.py::test_case_109,"ERROR tests/test_signal_dashboard.py::test_case_109 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 285, in test_case_109
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_signal_dashboard-svc' appears unreachable.",ENVIRONMENT
+184,tests/test_checkout.py::test_case_184,"FAILED tests/test_checkout.py::test_case_184 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 40, in test_case_184
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+0,tests/test_login.py::test_case_0,"FAILED tests/test_login.py::test_case_0 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 160, in test_case_0
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+76,tests/test_user_profile.py::test_case_76,"ERROR tests/test_user_profile.py::test_case_76 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 238, in test_case_76
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_user_profile-svc' appears unreachable.",ENVIRONMENT
+115,tests/test_api_auth.py::test_case_115,"ERROR tests/test_api_auth.py::test_case_115 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 245, in test_case_115
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_api_auth-svc' appears unreachable.",ENVIRONMENT
+100,tests/test_api_auth.py::test_case_100,"ERROR tests/test_api_auth.py::test_case_100 - OSError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 127, in test_case_100
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+18,tests/test_report_export.py::test_case_18,"FAILED tests/test_report_export.py::test_case_18 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 225, in test_case_18
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+169,tests/test_checkout.py::test_case_169,"FAILED tests/test_checkout.py::test_case_169 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 47, in test_case_169
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+84,tests/test_signal_dashboard.py::test_case_84,"ERROR tests/test_signal_dashboard.py::test_case_84 - OSError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 75, in test_case_84
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+196,tests/test_user_profile.py::test_case_196,"FAILED tests/test_user_profile.py::test_case_196 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 46, in test_case_196
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+154,tests/test_user_profile.py::test_case_154,"FAILED tests/test_user_profile.py::test_case_154 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 28, in test_case_154
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+53,tests/test_user_profile.py::test_case_53,"FAILED tests/test_user_profile.py::test_case_53 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 129, in test_case_53
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""confirm-modal"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+17,tests/test_report_export.py::test_case_17,"FAILED tests/test_report_export.py::test_case_17 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 48, in test_case_17
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+52,tests/test_train_scheduler.py::test_case_52,"FAILED tests/test_train_scheduler.py::test_case_52 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 105, in test_case_52
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+32,tests/test_api_auth.py::test_case_32,"FAILED tests/test_api_auth.py::test_case_32 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 142, in test_case_32
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""submit-btn"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+62,tests/test_diagnostics_panel.py::test_case_62,"ERROR tests/test_diagnostics_panel.py::test_case_62 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 287, in test_case_62
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_diagnostics_panel-svc' appears unreachable.",ENVIRONMENT
+85,tests/test_user_profile.py::test_case_85,"ERROR tests/test_user_profile.py::test_case_85 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 133, in test_case_85
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_user_profile-svc' appears unreachable.",ENVIRONMENT
+12,tests/test_checkout.py::test_case_12,"FAILED tests/test_checkout.py::test_case_12 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 139, in test_case_12
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""submit-btn"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+5,tests/test_login.py::test_case_5,"FAILED tests/test_login.py::test_case_5 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 101, in test_case_5
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""confirm-modal"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+54,tests/test_signal_dashboard.py::test_case_54,"FAILED tests/test_signal_dashboard.py::test_case_54 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 214, in test_case_54
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+215,tests/test_checkout.py::test_case_215,"FAILED tests/test_checkout.py::test_case_215 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 260, in test_case_215
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+168,tests/test_checkout.py::test_case_168,"FAILED tests/test_checkout.py::test_case_168 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 53, in test_case_168
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+209,tests/test_report_export.py::test_case_209,"FAILED tests/test_report_export.py::test_case_209 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 116, in test_case_209
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+48,tests/test_train_scheduler.py::test_case_48,"FAILED tests/test_train_scheduler.py::test_case_48 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 294, in test_case_48
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+70,tests/test_checkout.py::test_case_70,"ERROR tests/test_checkout.py::test_case_70 - OSError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 88, in test_case_70
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+213,tests/test_checkout.py::test_case_213,"FAILED tests/test_checkout.py::test_case_213 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 245, in test_case_213
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+15,tests/test_checkout.py::test_case_15,"FAILED tests/test_checkout.py::test_case_15 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 107, in test_case_15
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""user-table"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+91,tests/test_login.py::test_case_91,"ERROR tests/test_login.py::test_case_91 - OSError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 75, in test_case_91
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+139,tests/test_diagnostics_panel.py::test_case_139,"FAILED tests/test_diagnostics_panel.py::test_case_139 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 121, in test_case_139
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+155,tests/test_train_scheduler.py::test_case_155,"FAILED tests/test_train_scheduler.py::test_case_155 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 227, in test_case_155
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+161,tests/test_api_auth.py::test_case_161,"FAILED tests/test_api_auth.py::test_case_161 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 71, in test_case_161
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+92,tests/test_report_export.py::test_case_92,"ERROR tests/test_report_export.py::test_case_92 - OSError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 243, in test_case_92
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+197,tests/test_signal_dashboard.py::test_case_197,"FAILED tests/test_signal_dashboard.py::test_case_197 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 167, in test_case_197
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+153,tests/test_user_profile.py::test_case_153,"FAILED tests/test_user_profile.py::test_case_153 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 143, in test_case_153
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+113,tests/test_user_profile.py::test_case_113,"ERROR tests/test_user_profile.py::test_case_113 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 250, in test_case_113
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_user_profile-svc' appears unreachable.",ENVIRONMENT
+55,tests/test_api_auth.py::test_case_55,"FAILED tests/test_api_auth.py::test_case_55 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 252, in test_case_55
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""status-badge"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+167,tests/test_signal_dashboard.py::test_case_167,"FAILED tests/test_signal_dashboard.py::test_case_167 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 46, in test_case_167
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+8,tests/test_report_export.py::test_case_8,"FAILED tests/test_report_export.py::test_case_8 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 196, in test_case_8
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+71,tests/test_checkout.py::test_case_71,"ERROR tests/test_checkout.py::test_case_71 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 99, in test_case_71
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_checkout-svc' appears unreachable.",ENVIRONMENT
+181,tests/test_login.py::test_case_181,"FAILED tests/test_login.py::test_case_181 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 104, in test_case_181
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+157,tests/test_report_export.py::test_case_157,"FAILED tests/test_report_export.py::test_case_157 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 200, in test_case_157
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+125,tests/test_login.py::test_case_125,"FAILED tests/test_login.py::test_case_125 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 219, in test_case_125
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+25,tests/test_diagnostics_panel.py::test_case_25,"FAILED tests/test_diagnostics_panel.py::test_case_25 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 215, in test_case_25
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+106,tests/test_user_profile.py::test_case_106,"ERROR tests/test_user_profile.py::test_case_106 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 232, in test_case_106
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_user_profile-svc' appears unreachable.",ENVIRONMENT
+39,tests/test_login.py::test_case_39,"FAILED tests/test_login.py::test_case_39 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 137, in test_case_39
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""user-table"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+150,tests/test_user_profile.py::test_case_150,"FAILED tests/test_user_profile.py::test_case_150 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 128, in test_case_150
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+107,tests/test_user_profile.py::test_case_107,"ERROR tests/test_user_profile.py::test_case_107 - OSError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 224, in test_case_107
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+138,tests/test_checkout.py::test_case_138,"FAILED tests/test_checkout.py::test_case_138 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 33, in test_case_138
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+207,tests/test_user_profile.py::test_case_207,"FAILED tests/test_user_profile.py::test_case_207 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 295, in test_case_207
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+208,tests/test_report_export.py::test_case_208,"FAILED tests/test_report_export.py::test_case_208 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 298, in test_case_208
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+99,tests/test_api_auth.py::test_case_99,"ERROR tests/test_api_auth.py::test_case_99 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 227, in test_case_99
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_api_auth-svc' appears unreachable.",ENVIRONMENT
+34,tests/test_signal_dashboard.py::test_case_34,"FAILED tests/test_signal_dashboard.py::test_case_34 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 85, in test_case_34
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+210,tests/test_train_scheduler.py::test_case_210,"FAILED tests/test_train_scheduler.py::test_case_210 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 230, in test_case_210
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+60,tests/test_checkout.py::test_case_60,"ERROR tests/test_checkout.py::test_case_60 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 54, in test_case_60
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_checkout-svc' appears unreachable.",ENVIRONMENT
+24,tests/test_signal_dashboard.py::test_case_24,"FAILED tests/test_signal_dashboard.py::test_case_24 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 101, in test_case_24
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+180,tests/test_signal_dashboard.py::test_case_180,"FAILED tests/test_signal_dashboard.py::test_case_180 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 156, in test_case_180
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+126,tests/test_signal_dashboard.py::test_case_126,"FAILED tests/test_signal_dashboard.py::test_case_126 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 259, in test_case_126
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+183,tests/test_diagnostics_panel.py::test_case_183,"FAILED tests/test_diagnostics_panel.py::test_case_183 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 159, in test_case_183
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+9,tests/test_user_profile.py::test_case_9,"FAILED tests/test_user_profile.py::test_case_9 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 294, in test_case_9
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+11,tests/test_checkout.py::test_case_11,"FAILED tests/test_checkout.py::test_case_11 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 43, in test_case_11
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+35,tests/test_api_auth.py::test_case_35,"FAILED tests/test_api_auth.py::test_case_35 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 290, in test_case_35
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+230,tests/test_diagnostics_panel.py::test_case_230,"FAILED tests/test_diagnostics_panel.py::test_case_230 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 267, in test_case_230
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+104,tests/test_train_scheduler.py::test_case_104,"ERROR tests/test_train_scheduler.py::test_case_104 - OSError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 121, in test_case_104
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+166,tests/test_user_profile.py::test_case_166,"FAILED tests/test_user_profile.py::test_case_166 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 265, in test_case_166
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+77,tests/test_checkout.py::test_case_77,"ERROR tests/test_checkout.py::test_case_77 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 96, in test_case_77
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_checkout-svc' appears unreachable.",ENVIRONMENT
+179,tests/test_train_scheduler.py::test_case_179,"FAILED tests/test_train_scheduler.py::test_case_179 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 237, in test_case_179
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+118,tests/test_diagnostics_panel.py::test_case_118,"ERROR tests/test_diagnostics_panel.py::test_case_118 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 98, in test_case_118
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_diagnostics_panel-svc' appears unreachable.",ENVIRONMENT
+162,tests/test_train_scheduler.py::test_case_162,"FAILED tests/test_train_scheduler.py::test_case_162 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 204, in test_case_162
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+16,tests/test_user_profile.py::test_case_16,"FAILED tests/test_user_profile.py::test_case_16 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 214, in test_case_16
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+165,tests/test_user_profile.py::test_case_165,"FAILED tests/test_user_profile.py::test_case_165 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 72, in test_case_165
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+56,tests/test_user_profile.py::test_case_56,"FAILED tests/test_user_profile.py::test_case_56 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 99, in test_case_56
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""user-table"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+156,tests/test_report_export.py::test_case_156,"FAILED tests/test_report_export.py::test_case_156 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 262, in test_case_156
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+83,tests/test_report_export.py::test_case_83,"ERROR tests/test_report_export.py::test_case_83 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 230, in test_case_83
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_report_export-svc' appears unreachable.",ENVIRONMENT
+143,tests/test_diagnostics_panel.py::test_case_143,"FAILED tests/test_diagnostics_panel.py::test_case_143 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 270, in test_case_143
+    assert response.status_code == 200
+AssertionError: assert 500 == 200. Expected success response, backend raised NullPointerException after latest deploy.",CODE_REGRESSION
+158,tests/test_api_auth.py::test_case_158,"FAILED tests/test_api_auth.py::test_case_158 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 148, in test_case_158
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+6,tests/test_api_auth.py::test_case_6,"FAILED tests/test_api_auth.py::test_case_6 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 99, in test_case_6
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""user-table"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+120,tests/test_diagnostics_panel.py::test_case_120,"FAILED tests/test_diagnostics_panel.py::test_case_120 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 51, in test_case_120
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+59,tests/test_login.py::test_case_59,"FAILED tests/test_login.py::test_case_59 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 280, in test_case_59
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+204,tests/test_signal_dashboard.py::test_case_204,"FAILED tests/test_signal_dashboard.py::test_case_204 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 55, in test_case_204
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+27,tests/test_checkout.py::test_case_27,"FAILED tests/test_checkout.py::test_case_27 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 170, in test_case_27
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""confirm-modal"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+95,tests/test_diagnostics_panel.py::test_case_95,"ERROR tests/test_diagnostics_panel.py::test_case_95 - OSError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 55, in test_case_95
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+163,tests/test_login.py::test_case_163,"FAILED tests/test_login.py::test_case_163 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 293, in test_case_163
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+97,tests/test_report_export.py::test_case_97,"ERROR tests/test_report_export.py::test_case_97 - OSError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 226, in test_case_97
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+149,tests/test_login.py::test_case_149,"FAILED tests/test_login.py::test_case_149 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 273, in test_case_149
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+238,tests/test_signal_dashboard.py::test_case_238,"FAILED tests/test_signal_dashboard.py::test_case_238 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 122, in test_case_238
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+236,tests/test_user_profile.py::test_case_236,"FAILED tests/test_user_profile.py::test_case_236 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 37, in test_case_236
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+234,tests/test_report_export.py::test_case_234,"FAILED tests/test_report_export.py::test_case_234 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 132, in test_case_234
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+221,tests/test_report_export.py::test_case_221,"FAILED tests/test_report_export.py::test_case_221 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 48, in test_case_221
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+94,tests/test_login.py::test_case_94,"ERROR tests/test_login.py::test_case_94 - OSError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 286, in test_case_94
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+116,tests/test_train_scheduler.py::test_case_116,"ERROR tests/test_train_scheduler.py::test_case_116 - OSError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 159, in test_case_116
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+31,tests/test_user_profile.py::test_case_31,"FAILED tests/test_user_profile.py::test_case_31 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 29, in test_case_31
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""submit-btn"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+137,tests/test_signal_dashboard.py::test_case_137,"FAILED tests/test_signal_dashboard.py::test_case_137 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 78, in test_case_137
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+67,tests/test_signal_dashboard.py::test_case_67,"ERROR tests/test_signal_dashboard.py::test_case_67 - OSError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 198, in test_case_67
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+3,tests/test_train_scheduler.py::test_case_3,"FAILED tests/test_train_scheduler.py::test_case_3 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 278, in test_case_3
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+224,tests/test_checkout.py::test_case_224,"FAILED tests/test_checkout.py::test_case_224 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 215, in test_case_224
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+202,tests/test_diagnostics_panel.py::test_case_202,"FAILED tests/test_diagnostics_panel.py::test_case_202 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 267, in test_case_202
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+23,tests/test_user_profile.py::test_case_23,"FAILED tests/test_user_profile.py::test_case_23 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 66, in test_case_23
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+93,tests/test_train_scheduler.py::test_case_93,"ERROR tests/test_train_scheduler.py::test_case_93 - OSError
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 150, in test_case_93
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+142,tests/test_checkout.py::test_case_142,"FAILED tests/test_checkout.py::test_case_142 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 279, in test_case_142
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+231,tests/test_diagnostics_panel.py::test_case_231,"FAILED tests/test_diagnostics_panel.py::test_case_231 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 203, in test_case_231
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+216,tests/test_diagnostics_panel.py::test_case_216,"FAILED tests/test_diagnostics_panel.py::test_case_216 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 61, in test_case_216
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+101,tests/test_user_profile.py::test_case_101,"ERROR tests/test_user_profile.py::test_case_101 - OSError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 246, in test_case_101
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+172,tests/test_user_profile.py::test_case_172,"FAILED tests/test_user_profile.py::test_case_172 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 172, in test_case_172
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+185,tests/test_api_auth.py::test_case_185,"FAILED tests/test_api_auth.py::test_case_185 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 33, in test_case_185
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+173,tests/test_login.py::test_case_173,"FAILED tests/test_login.py::test_case_173 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 70, in test_case_173
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+220,tests/test_signal_dashboard.py::test_case_220,"FAILED tests/test_signal_dashboard.py::test_case_220 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_signal_dashboard.py"", line 173, in test_case_220
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+57,tests/test_train_scheduler.py::test_case_57,"FAILED tests/test_train_scheduler.py::test_case_57 - TimeoutException
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 49, in test_case_57
+    WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, ""submit-btn"")))
+selenium.common.exceptions.TimeoutException: element not found after 5s wait, sometimes takes longer under load.",FLAKY
+193,tests/test_api_auth.py::test_case_193,"FAILED tests/test_api_auth.py::test_case_193 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 185, in test_case_193
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+36,tests/test_train_scheduler.py::test_case_36,"FAILED tests/test_train_scheduler.py::test_case_36 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 179, in test_case_36
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+19,tests/test_train_scheduler.py::test_case_19,"FAILED tests/test_train_scheduler.py::test_case_19 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_train_scheduler.py"", line 181, in test_case_19
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+119,tests/test_diagnostics_panel.py::test_case_119,"ERROR tests/test_diagnostics_panel.py::test_case_119 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 228, in test_case_119
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_diagnostics_panel-svc' appears unreachable.",ENVIRONMENT
+29,tests/test_checkout.py::test_case_29,"FAILED tests/test_checkout.py::test_case_29 - StaleElementReferenceException
+Traceback (most recent call last):
+  File ""tests/test_checkout.py"", line 172, in test_case_29
+    element.click()
+selenium.common.exceptions.StaleElementReferenceException: stale element reference: element is not attached to the page document
+Note: this test passed on retry, appears intermittent (race condition in DOM render).",FLAKY
+205,tests/test_report_export.py::test_case_205,"FAILED tests/test_report_export.py::test_case_205 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 279, in test_case_205
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+86,tests/test_report_export.py::test_case_86,"ERROR tests/test_report_export.py::test_case_86 - OSError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 176, in test_case_86
+    driver = webdriver.Remote(command_executor=grid_url)
+OSError: [Errno 111] Connection refused: Selenium grid container out of memory (OOM), network unreachable.",ENVIRONMENT
+222,tests/test_report_export.py::test_case_222,"FAILED tests/test_report_export.py::test_case_222 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 240, in test_case_222
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+191,tests/test_diagnostics_panel.py::test_case_191,"FAILED tests/test_diagnostics_panel.py::test_case_191 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 273, in test_case_191
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+75,tests/test_report_export.py::test_case_75,"ERROR tests/test_report_export.py::test_case_75 - ConnectionError
+Traceback (most recent call last):
+  File ""tests/test_report_export.py"", line 86, in test_case_75
+    response = requests.get(url, timeout=10)
+requests.exceptions.ConnectionError: HTTPConnectionPool: Connection refused. Docker container 'test_report_export-svc' appears unreachable.",ENVIRONMENT
+206,tests/test_api_auth.py::test_case_206,"FAILED tests/test_api_auth.py::test_case_206 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_api_auth.py"", line 172, in test_case_206
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
+123,tests/test_diagnostics_panel.py::test_case_123,"FAILED tests/test_diagnostics_panel.py::test_case_123 - AttributeError
+Traceback (most recent call last):
+  File ""tests/test_diagnostics_panel.py"", line 295, in test_case_123
+    result = payload[""scheduleId""]
+AttributeError: 'NoneType' object has no attribute 'get'. Regression introduced in latest commit to scheduler module.",CODE_REGRESSION
+211,tests/test_user_profile.py::test_case_211,"FAILED tests/test_user_profile.py::test_case_211 - AssertionError
+Traceback (most recent call last):
+  File ""tests/test_user_profile.py"", line 215, in test_case_211
+    assert expected_count == actual_count
+AssertionError: assert 15 == 0. Test database appears empty, missing seed/fixture data for this environment.",TEST_DATA_ISSUE
+233,tests/test_login.py::test_case_233,"FAILED tests/test_login.py::test_case_233 - KeyError
+Traceback (most recent call last):
+  File ""tests/test_login.py"", line 274, in test_case_233
+    user_id = fixture_data[""user_id""]
+KeyError: 'user_id'. Test fixture missing expected column, schema mismatch in seed data.",TEST_DATA_ISSUE
